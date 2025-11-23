@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://snowfall-tracker.vercel.app/sitemap.xml
